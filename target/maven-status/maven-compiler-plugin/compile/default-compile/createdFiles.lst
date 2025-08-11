@@ -1,0 +1,12 @@
+com\github\andresortizjdk\controlador\EditarServlet.class
+com\github\andresortizjdk\controlador\listarServlet.class
+com\github\andresortizjdk\util\Conexion.class
+com\github\andresortizjdk\modelo\Cliente.class
+com\github\andresortizjdk\controlador\EliminarServlet.class
+com\github\andresortizjdk\controlador\crearUsuarioSV.class
+com\github\andresortizjdk\controlador\loginServlet.class
+com\github\andresortizjdk\controlador\cerrarSesionSV.class
+com\github\andresortizjdk\usuarioswebapp\JakartaRestConfiguration.class
+com\github\andresortizjdk\controlador\buscarServlet.class
+com\github\andresortizjdk\usuarioswebapp\resources\JakartaEE10Resource.class
+com\github\andresortizjdk\controlador\inicioServlet.class

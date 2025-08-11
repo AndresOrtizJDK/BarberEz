@@ -1,0 +1,32 @@
+@font-face {
+    font-family: Gotham;
+    src: url("../fonts/Gotham.otf");
+}
+@font-face {
+    font-family: GothamBold;
+    src: url("../fonts/Gotham-Bold.otf");
+}
+@font-face {
+    font-family: Monument;
+    src: url("../fonts/Monument.otf");
+}
+@font-face {
+    font-family: GothamUltra;
+    src: url("../fonts/Gotham-Ultra.otf");
+}
+@font-face {
+    font-family: Linotype;
+    src: url("../fonts/Linotype.otf");
+}
+
+.gotham {
+    font-family: Gotham;
+}
+
+.monument {
+    font-family: Monument;
+}
+
+.linotype {
+    font-family: Linotype;
+}

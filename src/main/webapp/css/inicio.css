@@ -1,0 +1,307 @@
+html,
+body {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #18132a;
+    user-select: none
+}
+
+#inicio {
+    height: 100vh;
+    background-image: url('assets/images/modelo1.svg');
+    background-position: bottom left;
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 100px;
+    background-color: #18132a;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    padding: 0 40px;
+    justify-content: space-between;
+    box-sizing: border-box;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    height: 50px;
+    width: auto;
+    transition: transform 0.3s;
+}
+
+.logo img:hover {
+    transform: scale(1.4);
+}
+
+header ul {
+    list-style: none;
+    margin-left: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    
+}
+
+header ul li {
+    margin-right: 20px;
+}
+
+nav {
+    margin-left: auto;
+    margin-right: 3rem;
+}
+
+
+#btnReservar {
+    background-color: #ee8291;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-family: GothamBold;
+    font-size: 17px;
+    text-decoration: none;
+    border: none;
+    width: 150px;
+    height: 47px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 80px;
+    cursor: pointer;
+    transition: box-shadow 0.2s ease-in-out;
+}
+
+#btnReservar:mouseleave {
+    box-shadow: none;
+}
+
+.active {
+    color: #ee8291;
+    text-decoration: underline;
+}
+
+section {
+    min-height: 100vh;
+    padding: 100px 20px;
+}
+
+header ul li a {
+    text-decoration: none;
+    color: white;
+    font-family: GothamBold;
+    font-size: 15px;
+}
+
+header nav a {
+    padding: 45px;
+    transition: 0.2s;
+}
+
+
+header nav ul {
+    margin-left: auto;
+}
+
+header ul li:hover a {
+    color: #ee8291;
+    text-decoration: underline;
+}
+
+.no-scroll {
+    overflow: hidden !important;
+    /* Bloquea el scroll cuando no está en contacto */
+}
+
+
+.imagen-inicio {
+    max-width: 100%;
+    height: 85%;
+    position: absolute;
+    top: 60%;
+    left: 18%;
+    transform: translate(-50%, -50%);
+    transition: transform 0.5s;
+}
+
+.imagen-inicio:hover {
+    transform: scale(1.2) translate(-40%, -40%);
+    transition: transform 0.5s;
+}
+
+.texto-inicio {
+    position: absolute;
+    top: 30%;
+    left: 38%;
+    transform: translateY(-50% -50%);
+}
+
+.texto-inicio h1 {
+    font-size: 80px;
+    font-family: GothamUltra;
+    font-weight: 900;
+    color: #faafb1;
+    line-height: 0.30;
+    letter-spacing: 3px;
+    transition: text-shadow 0.3s ease-in-out;
+}
+
+.texto-inicio h1:hover {
+    text-shadow: 0 0 10px rgba(250, 175, 177, 0.767);
+    transition: text-shadow 0.3s;
+}
+
+.texto-inicio h3 {
+    position: absolute;
+    font-size: 20px;
+    top: -5%;
+    color: #c2c0c0;
+}
+
+.texto-inicio h2 {
+    font-size: 20px;
+    position: absolute;
+    top: 80%;
+    color: azure;
+    font-size: 30px;
+    font-family: GothamUltra;
+    transition: text-shadow 0.3s ease-in-out;
+}
+
+.texto-inicio h2:hover {
+    text-shadow: 0 0 10px rgba(179, 174, 174, 0.767);
+    transition: text-shadow 0.3s;
+}
+
+#parrafo {
+    font-size: 23px;
+    font-style: italic;
+    color: #c2c0c0;
+    margin-top: auto;
+    margin-bottom: auto;
+    position: absolute;
+    top: 78%;
+    left: 70%;
+    transition: text-shadow 2s;
+}
+
+#parrafo:hover {
+    text-shadow: 0 0 10px rgba(216, 215, 215, 0.9);
+    transition: text-shadow 1s;
+}
+
+.linotype h2 {
+    position: absolute;
+    color: #faafb1;
+    font-size: 28px;
+    font-weight: 100;
+    top: 15%;
+    left: 75%;
+    transition: text-shadow 0.3s ease-in-out;
+    z-index: 1;
+}
+
+#Luz2 {
+    position: absolute;
+    top: -10%;
+    left: 60%;
+    rotate: 180deg;
+    pointer-events: none;
+}
+
+.linotype h2:hover {
+    text-shadow: 0 0 10px rgba(250, 175, 177, 0.767);
+    transition: text-shadow 0.3s;
+}
+
+#Flecha {
+    max-width: 11%;
+    height: 11%;
+    rotate: 15deg;
+    position: absolute;
+    top: 14%;
+    left: 83%;
+}
+
+#Luz {
+    margin-left: auto;
+    position: absolute;
+    top: 17%;
+    left: -15%;
+}
+
+
+
+/* Media Queries for Responsive Design */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        height: auto;
+        padding: 20px;
+    }
+
+    header ul {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    header ul li {
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+
+    #btnReservar {
+        margin-right: 0;
+        margin-top: 10px;
+    }
+
+    .texto-inicio {
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+
+    .texto-inicio h1 {
+        font-size: 40px;
+    }
+
+    .texto-inicio h2 {
+        font-size: 20px;
+    }
+
+    .texto-inicio h3 {
+        font-size: 15px;
+    }
+
+    #parrafo {
+        font-size: 18px;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .linotype h2 {
+        font-size: 24px;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    #Flecha {
+        max-width: 20%;
+        height: 20%;
+        top: 5%;
+        left: 75%;
+    }
+}
+

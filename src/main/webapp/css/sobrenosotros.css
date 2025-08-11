@@ -1,0 +1,206 @@
+.container {
+    width: 75vw;
+    max-width: 600px;
+    min-width: 320px;
+    margin: auto;
+    position: absolute;
+    top: 84vw;
+    left: 72vw;
+}
+
+.container img {
+    width: 100%;
+    height: auto; 
+}
+
+.cuadro {
+    width: 8rem;
+    max-width: 700px;
+    min-width: 320px;
+    margin: auto;
+    position: absolute;
+    top: 69vw;
+    left: 11vw; 
+   
+}
+
+.cuadro img {
+    width: 100%;
+    height: auto; 
+    transition: transform 0.5s;
+}
+
+.cuadro img:hover {
+    transform: scale(1.05) translate(0%, 2%);
+    transition: transform 0.5s;
+    border-radius: 10px;
+    
+}
+
+.container-com {
+    width: 75vw;
+    max-width: 450px;
+    min-width: 320px;
+    margin: auto;
+    position: absolute;
+    top: 85vw;
+    left: 57vw;
+}
+.container-com h2 {
+    position: absolute;
+    top: 4.5vw;
+    left: 5.8vw;
+    margin-top: auto;
+    margin-bottom: auto;
+    width: 65%; 
+    font-size: 1vw;
+    font-style: italic;
+}
+.container-com h3 {
+    position: absolute;
+    top: 12vw;
+    left: 15vw;
+    margin-top: auto;
+    margin-bottom: auto;
+    width: 65%; 
+    font-size: 1vw;
+    color: #d19496;
+}
+
+.container-com img {
+    width: 100%;
+    height: auto; 
+}
+
+#LuzSN {
+    margin-left: auto;
+    position: absolute;
+    top: 70vw;
+    left: -13vw;
+    opacity: 0.7;
+    pointer-events: none;
+}
+
+.titulo{
+    font-size: 2vw;
+    font-family: GothamUltra;
+    font-weight: 900;
+    color: #faafb1;
+    line-height: 0.30;
+    letter-spacing: 3px;
+    transition: text-shadow 0.3s ease-in-out;
+    position: absolute;
+    top: 63.5vw;
+    left: 11.6vw;
+}
+
+.titulo:hover {
+    text-shadow: 0 0 10px rgba(250, 175, 177, 0.767);
+    transition: text-shadow 0.3s;
+}
+
+.texto {
+    color: #e6e6e6;
+    line-height: 1.4;
+    letter-spacing: 1px;
+    margin-top: auto;
+    margin-bottom: auto;
+    width: 48%;
+    position: absolute;
+    top: 68vw;
+    left: 35vw;
+    font-size: 2 rem;   
+    text-transform: uppercase;
+    opacity: 0.8;
+    
+}
+#redes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    position: fixed; 
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(0, 0, 0, 0.1); 
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+
+#redes a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+}
+
+#redes img {
+    width: 130%;
+    height: auto;
+    transition: transform 0.3s ease-in-out;
+}
+
+#redes img:hover {
+    transform: scale(1.2);
+}
+
+
+footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background-color: #221B3C;
+    color: white;
+    text-align: center;
+    padding: 60px;
+    transition: transform 0.3s ease-in-out, opacity 0.3s ease-in-out;
+    transform: translateY(100%);
+    opacity: 0;
+    visibility: hidden;
+    z-index: 1000;
+    pointer-events: none;
+}
+
+/* Clase para mostrar el footer con animación */
+.footer-visible {
+    transform: translateY(0);
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+.footer-hidden {
+    transform: translateY(100%);
+    opacity: 0;
+    transition: transform 0.5s ease-in-out, opacity 0.5s ease-in-out;
+}
+
+#contacto {
+    display: flex;
+    justify-content: flex-start; /* Alinea los elementos a la izquierda */
+    align-items: center; /* Centra verticalmente */
+    padding: 20px;
+    background-color: #333; /* Ajusta según el diseño */
+    width: 100%; /* Asegura que el footer ocupe todo el ancho */
+}
+
+#redesfooter {
+    display: flex;
+    align-items: center;
+    gap: 15px; /* Espacio entre íconos */
+    margin-left: 0; /* Elimina cualquier margen izquierdo */
+    padding-left: 20px; /* Añade un pequeño espacio desde el borde izquierdo */
+}
+
+#redesfooter img {
+    width: 40px; /* Tamaño de los íconos */
+    height: auto;
+    transition: transform 0.3s ease-in-out;
+}
+
+#redesfooter img:hover {
+    transform: scale(1.2);
+}
+

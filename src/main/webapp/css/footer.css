@@ -1,0 +1,81 @@
+
+.footer-visible {
+    transform: translateY(0);
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+.footer-hidden {
+    transform: translateY(100%);
+    opacity: 0;
+    transition: transform 0.5s ease-in-out, opacity 0.5s ease-in-out;
+}
+
+#contacto {
+    display: flex;  /* Usa flexbox para organizar los elementos */
+    justify-content: space-evenly; /* Separa los elementos en los extremos */
+    align-items: center;
+    padding: 20px;
+    background-color: #221B3C;
+    width: 100%;
+}
+
+#redesfooter {
+    display: flex;
+    justify-content: flex-start; /* Alinea los elementos a la izquierda */
+    align-items: center;
+    gap: 15px;
+    position: relative; /* Cambiado de absolute a relative */
+    left: 0; /* Asegura que se mantenga en la izquierda */
+    background: rgba(0, 0, 0, 0.1); 
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+
+#redesfooter a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+}
+
+#redesfooter img {
+    width: 130%;
+    height: auto;
+    transition: transform 0.3s ease-in-out;
+}
+
+
+#infofooter {
+    display: flex;
+    flex-direction: row; /* Asegura que los elementos estén en fila */
+    align-items: center; /* Alinea los elementos verticalmente */
+    justify-content: flex-end; /* Alinea los elementos a la derecha */
+    gap: 20px; /* Espaciado entre los elementos */
+    padding-right: 40px; /* Ajusta la separación del borde derecho */
+    position: relative;
+    right: -60px; /* Ajuste de posición hacia la derecha */
+    background-color: #221B3C;
+}
+
+.info-box {
+    background: rgba(0, 0, 0, 0.1);
+    color: white;
+    padding: 10px;
+    font-size: 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+    white-space: nowrap;
+    float: left; 
+    text-decoration: none;
+    
+}
+
+.info-box:hover {
+    background-color: #3f2b3f;
+}
+
+
